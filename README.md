@@ -1,1 +1,1 @@
-# Pinterest-Growth-Automation-Privacy-Policy
+# Pintrest Growth Automation
