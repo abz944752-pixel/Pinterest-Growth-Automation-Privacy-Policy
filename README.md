@@ -1,1 +1,1 @@
-# pinterest-automation-privacy-3.
+# Pinterest-Growth-Automation-Privacy-Policy
